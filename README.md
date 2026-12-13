@@ -30,13 +30,11 @@
 
 ---
 
-## Vorschau der App-Oberfläche (`DeckHost.exe`)
-
-> Lege deine Screenshots unter diesen Dateinamen im Ordner `docs/images/` ab, damit sie hier automatisch angezeigt werden.
+## Vorschau der Benutzeroberfläche (`DeckHost.exe`)
 
 | Hauptfenster (`DeckHost.exe`) | PIN-Kopplung | Web-Ansicht (`http://steam-deck.xo.je`) |
 | :---: | :---: | :---: |
-| ![Hauptfenster](docs/images/ui-main.png) | ![PIN-Kopplung](docs/images/ui-pin.png) | ![Web-Ansicht](docs/images/ui-web.png) |
+| ![Hauptfenster](docs/images/Screenshot%202026-12-13%20212735.png) | ![PIN-Kopplung](docs/images/Screenshot%202026-12-13%20212959.png) | ![Web-Ansicht](docs/images/screenshot-2026-12-13-213110.png) |
 
 ---
 
@@ -53,7 +51,7 @@
 1. Lade unter **[Releases](../../releases)** nur die eine Datei **`DeckHost.exe`** herunter.
 2. Starte **`DeckHost.exe`** per Doppelklick (falls Windows SmartScreen erscheint, klicke auf *Weitere Informationen* und *Trotzdem ausführen*). Alle benötigten Komponenten werden automatisch im Hintergrund eingerichtet.
 
-![Schritt 1 – Einzelne DeckHost.exe](docs/images/step1-exe.png)
+![Schritt 1 – Einzelne DeckHost.exe](docs/images/Screenshot%202026-12-13%20213250.png)
 
 ---
 
@@ -61,7 +59,7 @@
 1. Öffne **[http://steam-deck.xo.je](http://steam-deck.xo.je)** im Browser.
 2. Erstelle ein Benutzerkonto und melde dich an.
 
-![Schritt 2 – Browser Login](docs/images/step2-web-login.png)
+![Schritt 2 – Browser Login](docs/images/screenshot-2026-12-13-213326.png)
 
 ---
 
@@ -72,16 +70,16 @@
    [http://steam-deck.xo.je/api.php](http://steam-deck.xo.je/api.php)
    ```
 
-![Schritt 3 – Web-Adresse eintragen](docs/images/step3-app-url.png)
+![Schritt 3 – Web-Adresse eintragen](docs/images/screenshot-2026-12-13-214439.png)
 
 ---
 
 ### 4. PC per PIN verknüpfen & streamen
-1. Klicke in `DeckHost.exe` auf **`Web verknüpfen`**, um deine **6-stellige PIN** anzuzeigen.
+1. Klicke in `DeckHost.exe` auf **`Web verknüpfen`**, um deine **6-stellige Web-PIN** anzuzeigen.
 2. Gib diese PIN im Browser auf **[http://steam-deck.xo.je](http://steam-deck.xo.je)** ein.
 3. Sobald oben rechts **`PC ONLINE`** steht, kannst du ein Spiel oder den Desktop starten.
 
-![Schritt 4 – PIN im Browser eingeben](docs/images/step4-web-pin.png)
+![Schritt 4 – Web-PIN in DeckHost](docs/images/Screenshot%202026-12-13%20213418.png)
 
 ---
 
