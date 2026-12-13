@@ -63,23 +63,22 @@
 
 ---
 
-### 3. Webseite in `DeckHost.exe` eintragen
-1. Klicke in `DeckHost.exe` auf **`Web-Adresse`**.
-2. Trage exakt diese Adresse ein und klicke auf **`OK`**:
+### 3. Web-Adresse in `DeckHost.exe` eintragen & PIN erzeugen
+1. Klicke in **`DeckHost.exe`** auf **`Web-Adresse`**, trage exakt diese URL ein und bestätige mit **`OK`**:
    ```text
    [http://steam-deck.xo.je/api.php](http://steam-deck.xo.je/api.php)
    ```
+2. Klicke anschließend in **`DeckHost.exe`** auf **`Web verknüpfen`**, damit die **6-stellige Web-PIN** angezeigt wird.
 
-![Schritt 3 – Web-Adresse eintragen](docs/images/screenshot-2026-12-13-214439.png)
+![Schritt 3 – Web-PIN in DeckHost erzeugen](docs/images/Screenshot%202026-12-13%20213418.png)
 
 ---
 
-### 4. PC per PIN verknüpfen & streamen
-1. Klicke in `DeckHost.exe` auf **`Web verknüpfen`**, um deine **6-stellige Web-PIN** anzuzeigen.
-2. Gib diese PIN im Browser auf **[http://steam-deck.xo.je](http://steam-deck.xo.je)** ein.
-3. Sobald oben rechts **`PC ONLINE`** steht, kannst du ein Spiel oder den Desktop starten.
+### 4. PIN im Browser eingeben & PC verbinden
+1. Gib die angezeigte **6-stellige PIN** im Browser auf **[http://steam-deck.xo.je](http://steam-deck.xo.je)** in das Feld **`KOPPLUNGS-PIN`** ein und klicke auf **`PC VERKNÜPFEN`**.
+2. Sobald oben rechts **`PC ONLINE`** steht, kannst du ein Spiel oder den Desktop starten.
 
-![Schritt 4 – Web-PIN in DeckHost](docs/images/Screenshot%202026-12-13%20213418.png)
+![Schritt 4 – PC einmalig verknüpfen im Browser](docs/images/screenshot-2026-12-13-214439.png)
 
 ---
 
